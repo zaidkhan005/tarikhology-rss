@@ -44,7 +44,10 @@ def discover_articles() -> list[dict[str, str]]:
     soup = get_soup(LIBRARY)
     found: dict[str, dict[str, str]] = {}
 
-    for anchor in soup.find_all("a", href=True):
+    # Keep discovery inside the page's main content. Scanning the whole HTML
+    # also picks up global navigation links and unrelated site pages.
+    content_root = soup.find("main") or soup
+    for anchor in content_root.find_all("a", href=True):
         absolute = urljoin(BASE, anchor["href"].strip())
         parsed = urlparse(absolute)
         path = parsed.path.rstrip("/") or "/"
@@ -103,6 +106,7 @@ def discover_articles() -> list[dict[str, str]]:
 
     if not articles:
         raise RuntimeError("No article links found on the Tarikhology library page; refusing to publish an empty feed.")
+    print("Discovered article URLs:", ", ".join(article["url"] for article in articles))
     return articles
 
 
