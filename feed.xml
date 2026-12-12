@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Tarikhology — Free Islamic History Essays</title>
+    <link>https://tarikhology.co.uk/library</link>
+    <description>Free essays from Tarikhology's public library. This feed lists article titles and links; full articles remain on Tarikhology.</description>
+    <language>en-gb</language>
+    <generator>Tarikhology RSS bridge</generator>
+    <item>
+      <title>What is Islamic History?</title>
+      <link>https://tarikhology.co.uk/what-is-islamic-history</link>
+      <guid isPermaLink="true">https://tarikhology.co.uk/what-is-islamic-history</guid>
+    </item>
+    <item>
+      <title>Who was Muhammad (S.A.W)?</title>
+      <link>https://tarikhology.co.uk/who-was-muhammad-saw</link>
+      <guid isPermaLink="true">https://tarikhology.co.uk/who-was-muhammad-saw</guid>
+    </item>
+    <item>
+      <title>Timeline of the life of the Prophet (SAW)</title>
+      <link>https://tarikhology.co.uk/timeline-of-the-life-of-the-prophet-saw</link>
+      <guid isPermaLink="true">https://tarikhology.co.uk/timeline-of-the-life-of-the-prophet-saw</guid>
+    </item>
+    <item>
+      <title>The Misrepresented Prophet</title>
+      <link>https://tarikhology.co.uk/the-misrepresented-prophet</link>
+      <guid isPermaLink="true">https://tarikhology.co.uk/the-misrepresented-prophet</guid>
+    </item>
+    <item>
+      <title>Did Muhammad (S.A.W) really exist?</title>
+      <link>https://tarikhology.co.uk/did-muhammed-really-exist</link>
+      <guid isPermaLink="true">https://tarikhology.co.uk/did-muhammed-really-exist</guid>
+    </item>
+    <item>
+      <title>The Satanic Verses</title>
+      <link>https://tarikhology.co.uk/the-satanic-verses</link>
+      <guid isPermaLink="true">https://tarikhology.co.uk/the-satanic-verses</guid>
+    </item>
+    <item>
+      <title>Was the Prophet Muhammad (SAW)'s marriage to A'isha immoral?</title>
+      <link>https://tarikhology.co.uk/was-the-prophet-muhammad-saws-marriage-to-aisha-immoral</link>
+      <guid isPermaLink="true">https://tarikhology.co.uk/was-the-prophet-muhammad-saws-marriage-to-aisha-immoral</guid>
+    </item>
+    <item>
+      <title>The Battle of al-Jamal</title>
+      <link>https://tarikhology.co.uk/the-battle-of-al-jamal</link>
+      <guid isPermaLink="true">https://tarikhology.co.uk/the-battle-of-al-jamal</guid>
+    </item>
+    <item>
+      <title>The Death Penalty Contextualised</title>
+      <link>https://tarikhology.co.uk/the-death-penalty-contextualised</link>
+      <guid isPermaLink="true">https://tarikhology.co.uk/the-death-penalty-contextualised</guid>
+    </item>
+    <item>
+      <title>What the Qur'ān's verses on fighting actually say</title>
+      <link>https://tarikhology.co.uk/quranicviolence</link>
+      <guid isPermaLink="true">https://tarikhology.co.uk/quranicviolence</guid>
+    </item>
+  </channel>
+</rss>
