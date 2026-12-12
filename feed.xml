@@ -5,66 +5,8 @@
     <link>https://tarikhology.co.uk/library</link>
     <description>New and existing free essays from Tarikhology's public library. This feed lists article titles, links and short descriptions; articles remain hosted on Tarikhology.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:46:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:46:53 +0000</lastBuildDate>
     <generator>Tarikhology RSS bridge</generator>
-    <item>
-      <title>Our Work — Tarikhology</title>
-      <link>https://tarikhology.co.uk/ourwork</link>
-      <guid isPermaLink="true">https://tarikhology.co.uk/ourwork</guid>
-      <description>What Tarikhology makes: The Prophet's Life app, books, the Tarikhology Podcast, a free Library of essays, free seerah sessions, and Sayf Allah, our video game.</description>
-    </item>
-    <item>
-      <title>Islamic history, simplified and examined at the source.</title>
-      <link>https://tarikhology.co.uk/our-mission-statement</link>
-      <guid isPermaLink="true">https://tarikhology.co.uk/our-mission-statement</guid>
-      <description>Tarikhology's story and mission: making Islamic history accessible, examined at the source, through apps, books, essays, films and games.</description>
-    </item>
-    <item>
-      <title>Our Core Team</title>
-      <link>https://tarikhology.co.uk/team</link>
-      <guid isPermaLink="true">https://tarikhology.co.uk/team</guid>
-      <description>The team behind Tarikhology, an independent publisher of Islamic history based in London.</description>
-    </item>
-    <item>
-      <title>The Prophet’s Life</title>
-      <link>https://tarikhology.co.uk/the-prophets-life</link>
-      <guid isPermaLink="true">https://tarikhology.co.uk/the-prophets-life</guid>
-      <description>The Prophet's Life: an interactive seerah app for children, teens and adults. English narration, 18 languages, quizzes, map and timeline. On Google Play and the App Store.</description>
-    </item>
-    <item>
-      <title>Light the Lantern — Tarikhology</title>
-      <link>https://tarikhology.co.uk/light-the-lantern</link>
-      <guid isPermaLink="true">https://tarikhology.co.uk/light-the-lantern</guid>
-    </item>
-    <item>
-      <title>SAYFALLAH</title>
-      <link>https://tarikhology.co.uk/sayfallah</link>
-      <guid isPermaLink="true">https://tarikhology.co.uk/sayfallah</guid>
-      <description>Sayf Allah: a Tarikhology video game. Play as Khalid ibn al-Walid in the Ridda Wars, built from the classical sources. Coming to PC, PlayStation and Xbox in 2027.</description>
-    </item>
-    <item>
-      <title>Gallery</title>
-      <link>https://tarikhology.co.uk/gallery</link>
-      <guid isPermaLink="true">https://tarikhology.co.uk/gallery</guid>
-      <description>Photos from Tarikhology at community events, fairs and bazaars in London.</description>
-    </item>
-    <item>
-      <title>Support Us — Tarikhology</title>
-      <link>https://tarikhology.co.uk/support-us</link>
-      <guid isPermaLink="true">https://tarikhology.co.uk/support-us</guid>
-      <description>Support Tarikhology's free essays, research and community seerah sessions.</description>
-    </item>
-    <item>
-      <title>Collaborate with us</title>
-      <link>https://tarikhology.co.uk/collaborate</link>
-      <guid isPermaLink="true">https://tarikhology.co.uk/collaborate</guid>
-    </item>
-    <item>
-      <title>The Prophet’s Life</title>
-      <link>https://tarikhology.co.uk/projects</link>
-      <guid isPermaLink="true">https://tarikhology.co.uk/projects</guid>
-      <description>The Prophet's Life: an interactive seerah app for children, teens and adults. English narration, 18 languages, quizzes, map and timeline. On Google Play and the App Store.</description>
-    </item>
     <item>
       <title>What is Islamic History?</title>
       <link>https://tarikhology.co.uk/what-is-islamic-history</link>
@@ -124,18 +66,6 @@
       <link>https://tarikhology.co.uk/the-death-penalty-contextualised</link>
       <guid isPermaLink="true">https://tarikhology.co.uk/the-death-penalty-contextualised</guid>
       <description>Capital punishment in Judaism, Christianity and Islam: what each scripture and legal tradition actually says, compared side by side.</description>
-    </item>
-    <item>
-      <title>Privacy Policy</title>
-      <link>https://tarikhology.co.uk/app-privacy</link>
-      <guid isPermaLink="true">https://tarikhology.co.uk/app-privacy</guid>
-      <description>Privacy policy for The Prophet's Life app by Tarikhology Limited: what data the app uses and how it is protected.</description>
-    </item>
-    <item>
-      <title>Terms of Service</title>
-      <link>https://tarikhology.co.uk/terms</link>
-      <guid isPermaLink="true">https://tarikhology.co.uk/terms</guid>
-      <description>The terms for using tarikhology.co.uk, Tarikhology's apps and online tools.</description>
     </item>
   </channel>
 </rss>
