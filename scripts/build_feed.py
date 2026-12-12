@@ -26,12 +26,12 @@ EXCLUDED = {
     "/library", "/about", "/contact", "/privacy-policy",
     "/terms-of-service", "/events", "/listen", "/watch",
 }
-TRACKING = re.compile(r"\\s*(?:Read the essay|Read essay|Read it now!?|Read more|→)\\s*$", re.I)
+TRACKING = re.compile(r"\s*(?:Read the essay|Read essay|Read it now!?|Read more|→)\\s*$", re.I)
 
 
 def clean(value: str) -> str:
     value = html.unescape(value or "")
-    return re.sub(r"\\s+", " ", value).strip()
+    return re.sub(r"\s+", " ", value).strip()
 
 
 def get_soup(url: str) -> BeautifulSoup:
@@ -78,7 +78,7 @@ def discover_articles() -> list[dict[str, str]]:
             else:
                 title_tag = page.find("title")
                 title = clean(title_tag.get_text(" ", strip=True)) if title_tag else item["label"]
-            title = re.sub(r"\\s*[|–—-]\\s*Tarikhology\\s*$", "", title, flags=re.I).strip()
+            title = re.sub(r"\s*[|–—-]\\s*Tarikhology\\s*$", "", title, flags=re.I).strip()
 
             description = ""
             meta = page.find("meta", attrs={"name": "description"})
